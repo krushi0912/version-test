@@ -6,6 +6,6 @@ abstract class Controller
 {
     public function __invoke(): View
     {
-        return false;
+        return true;
     }
 }
